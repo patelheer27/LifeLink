@@ -1,7 +1,5 @@
 # 3. Project Profile
 
-> *Sample details. Names, dates, and institution details below are placeholders. Replace them with your own.*
-
 | Item | Details |
 |---|---|
 | Project title | LifeLink: Unified Blood Supply & Donor-Matching Platform |
