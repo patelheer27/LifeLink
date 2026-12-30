@@ -23,5 +23,5 @@
 | SMS / OTP gateway | Twilio (test mode) — phone verification and number masking |
 | Maps & geolocation | Google Maps / Geolocation API (donor-request matching by location) |
 | Deployment | Vercel (web frontend), Render (backend and database), Expo (donor mobile build) |
-| Source code repository | https://github.com/FCAIT-PG/Capstone-Sample |
+| Source code repository | https://github.com/patelheer27/LifeLink.git |
 | Live demo | https://lifelink-demo.vercel.app (placeholder) |
